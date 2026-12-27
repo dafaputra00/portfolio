@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="600" text-anchor="middle">
+  <rect width="300" height="300" rx="8" fill="#171717"/>
+  <rect x="50" y="16" width="200" height="50" rx="10" fill="#262626" stroke="#a78bfa" stroke-width="3"/>
+  <text x="150" y="50" fill="#f5f5f5">Tailscale</text>
+  <path d="M150 68v28M141 87l9 10 9-10" fill="none" stroke="#a3a3a3" stroke-width="3"/>
+  <rect x="14" y="102" width="272" height="184" rx="12" fill="none" stroke="#737373" stroke-width="3" stroke-dasharray="8 6"/>
+  <text x="150" y="134" fill="#a3a3a3">Home server</text>
+  <rect x="28" y="150" width="116" height="50" rx="10" fill="#4c1d95"/>
+  <text x="86" y="184" fill="#f5f5f5">Caddy</text>
+  <path d="M86 202v18M78 212l8 9 8-9" fill="none" stroke="#a3a3a3" stroke-width="3"/>
+  <rect x="28" y="224" width="116" height="50" rx="10" fill="#1e3a8a"/>
+  <text x="86" y="258" fill="#f5f5f5">Vault</text>
+  <rect x="156" y="150" width="116" height="124" rx="10" fill="#134e4a"/>
+  <text x="214" y="206" fill="#f5f5f5">Immich</text>
+  <text x="214" y="238" fill="#99f6e4" font-size="22">photos</text>
+</svg>

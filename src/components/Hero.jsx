@@ -34,7 +34,7 @@ export const Hero = () => {
                 initial='hidden'
                 animate='visible'
                 className='bg-gradient-to-r from-gray-200 via-gray-400 to-gray-200 bg-clip-text text-4xl tracking-tight text-transparent'>
-                    IT-OPS
+                    DevOps Engineer
                 </motion.span>
                 <motion.p 
                 variants={container(1)}
