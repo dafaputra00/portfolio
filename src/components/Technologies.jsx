@@ -1,6 +1,9 @@
 import React from 'react'
 import { FaDocker, FaLinux, FaReact, FaPython } from 'react-icons/fa'
-import { SiBamboo, SiRedhatopenshift, SiKubernetes, SiAnsible } from "react-icons/si"
+import {
+  SiAnsible, SiArgo, SiBamboo, SiCeph, SiF5, SiGitlab, SiGooglecloud, SiGrafana, SiJenkins,
+  SiKong, SiKubernetes, SiNutanix, SiPrometheus, SiRancher, SiRedhatopenshift,
+} from "react-icons/si"
 import { motion } from 'framer-motion'
 
 const iconVariants = (duration) => ({
@@ -15,6 +18,28 @@ const iconVariants = (duration) => ({
         }
     }
 })
+
+const TECHNOLOGIES = [
+  { name: 'Linux', Icon: FaLinux, color: 'text-white-500', duration: 2 },
+  { name: 'Kubernetes', Icon: SiKubernetes, color: 'text-blue-500', duration: 5 },
+  { name: 'Google Cloud', Icon: SiGooglecloud, color: 'text-blue-400', duration: 3 },
+  { name: 'Rancher', Icon: SiRancher, color: 'text-sky-500', duration: 7 },
+  { name: 'Nutanix', Icon: SiNutanix, color: 'text-violet-400', duration: 4 },
+  { name: 'Docker', Icon: FaDocker, color: 'text-blue-600', duration: 8 },
+  { name: 'Red Hat OpenShift', Icon: SiRedhatopenshift, color: 'text-red-700', duration: 9 },
+  { name: 'Argo CD', Icon: SiArgo, color: 'text-orange-500', duration: 3 },
+  { name: 'GitLab CI', Icon: SiGitlab, color: 'text-orange-600', duration: 6 },
+  { name: 'Jenkins', Icon: SiJenkins, color: 'text-red-400', duration: 4 },
+  { name: 'Bamboo', Icon: SiBamboo, color: 'text-green-600', duration: 7 },
+  { name: 'Ansible', Icon: SiAnsible, color: 'text-red-500', duration: 3 },
+  { name: 'F5', Icon: SiF5, color: 'text-red-600', duration: 5 },
+  { name: 'Kong', Icon: SiKong, color: 'text-teal-400', duration: 8 },
+  { name: 'Ceph', Icon: SiCeph, color: 'text-rose-500', duration: 4 },
+  { name: 'Prometheus', Icon: SiPrometheus, color: 'text-orange-500', duration: 6 },
+  { name: 'Grafana', Icon: SiGrafana, color: 'text-amber-500', duration: 3 },
+  { name: 'Python', Icon: FaPython, color: 'text-blue-500', duration: 7 },
+  { name: 'React', Icon: FaReact, color: 'text-blue-400', duration: 2 },
+]
 
 export const Technologies = () => {
   return (
@@ -31,62 +56,17 @@ export const Technologies = () => {
             initial={{ opacity: 0, x: -100 }}
             transition={{ duration: 1.5 }}
             className='flex flex-wrap items-center justify-center gap-4'>
-                <motion.div 
-                    variants={iconVariants(2)}
-                    initial='initial'
-                    animate='animate'
-                    className='rounded-2xl border-4 border-neutral-800 p-4'>
-                        <FaLinux className='text-7xl text-white-500' />
-                </motion.div>
-                <motion.div 
-                    variants={iconVariants(7)}
-                    initial='initial'
-                    animate='animate'
-                    className='rounded-2xl border-4 border-neutral-800 p-4'>
-                        <FaPython className='text-7xl text-blue-500' />
-                </motion.div>
-                <motion.div 
-                    variants={iconVariants(3)}
-                    initial='initial'
-                    animate='animate'
-                    className='rounded-2xl border-4 border-neutral-800 p-4'>
-                        <SiAnsible className='text-7xl text-red-500' />
-                </motion.div>
-                <motion.div 
-                    variants={iconVariants(8)}
-                    initial='initial'
-                    animate='animate'
-                    className='rounded-2xl border-4 border-neutral-800 p-4'>
-                        <FaDocker className='text-7xl text-blue-600' />
-                </motion.div>
-                <motion.div 
-                    variants={iconVariants(4)}
-                    initial='initial'
-                    animate='animate'
-                    className='rounded-2xl border-4 border-neutral-800 p-4'>
-                        <SiBamboo className='text-7xl text-green-600' />
-                </motion.div>
-                <motion.div 
-                    variants={iconVariants(9)}
-                    initial='initial'
-                    animate='animate'
-                    className='rounded-2xl border-4 border-neutral-800 p-4'>
-                        <SiRedhatopenshift className='text-7xl text-red-700' />
-                </motion.div>
-                <motion.div 
-                    variants={iconVariants(5)}
-                    initial='initial'
-                    animate='animate'
-                    className='rounded-2xl border-4 border-neutral-800 p-4'>
-                        <SiKubernetes className='text-7xl text-blue-500' />
-                </motion.div>
-                <motion.div 
-                    variants={iconVariants(2)}
-                    initial='initial'
-                    animate='animate'
-                    className='rounded-2xl border-4 border-neutral-800 p-4'>
-                        <FaReact className='text-7xl text-blue-400' />
-                </motion.div>
+                {TECHNOLOGIES.map(({ name, Icon, color, duration }) => (
+                  <motion.div
+                      key={name}
+                      title={name}
+                      variants={iconVariants(duration)}
+                      initial='initial'
+                      animate='animate'
+                      className='rounded-2xl border-4 border-neutral-800 p-4'>
+                          <Icon className={`text-7xl ${color}`} />
+                  </motion.div>
+                ))}
         </motion.div>
     </div>
   )

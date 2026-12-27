@@ -31,13 +31,6 @@ export const Experience = () => {
                             <span className='text-sm text-purple-100'>{experience.company}</span>
                         </h6>
                         <p className='mb-4 text-neutral-300'>{experience.description}</p>
-                        {experience.highlights && (
-                          <ul className='mb-4 list-disc space-y-2 pl-5 text-neutral-300'>
-                            {experience.highlights.map((highlight, index) => (
-                              <li key={index}>{highlight}</li>
-                            ))}
-                          </ul>
-                        )}
                         <div className='flex flex-wrap gap-2'>
                           {experience.technologies.map((technology, index) => (
                               <span key={index} className='rounded bg-neutral-900 px-2 py-1 text-sm font-medium text-purple-800'>{technology}</span>
